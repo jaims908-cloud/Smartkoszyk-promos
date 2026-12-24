@@ -1,0 +1,67 @@
+{
+  "updatedAt": "2026-12-24",
+  "source": "blix.pl",
+  "currency": "PLN",
+  "promos": [
+    {
+      "ingredientKey": "butter",
+      "name": "Masło Ekstra 200 g",
+      "store": "Biedronka",
+      "price": 5.99,
+      "oldPrice": 8.49,
+      "unit": "szt",
+      "validUntil": "2026-12-30",
+      "url": "https://blix.pl/"
+    },
+    {
+      "ingredientKey": "milk",
+      "name": "Mleko UHT 3,2% 1 L",
+      "store": "Lidl",
+      "price": 2.99,
+      "oldPrice": 4.19,
+      "unit": "l",
+      "validUntil": "2026-12-29",
+      "url": "https://blix.pl/"
+    },
+    {
+      "ingredientKey": "eggs",
+      "name": "Jaja ściółkowe M 10 szt.",
+      "store": "Biedronka",
+      "price": 7.49,
+      "oldPrice": 9.99,
+      "unit": "pack",
+      "validUntil": "2026-12-30",
+      "url": "https://blix.pl/"
+    },
+    {
+      "ingredientKey": "chicken_breast",
+      "name": "Pierś z kurczaka",
+      "store": "Kaufland",
+      "price": 17.99,
+      "oldPrice": 24.99,
+      "unit": "kg",
+      "validUntil": "2026-12-28",
+      "url": "https://blix.pl/"
+    },
+    {
+      "ingredientKey": "tomatoes",
+      "name": "Pomidory malinowe",
+      "store": "Lidl",
+      "price": 9.99,
+      "oldPrice": 14.99,
+      "unit": "kg",
+      "validUntil": "2026-12-29",
+      "url": "https://blix.pl/"
+    },
+    {
+      "ingredientKey": "cheese",
+      "name": "Ser Gouda plastry 250 g",
+      "store": "Dino",
+      "price": 6.49,
+      "oldPrice": 8.99,
+      "unit": "pack",
+      "validUntil": "2026-12-31",
+      "url": "https://blix.pl/"
+    }
+  ]
+}
