@@ -1,0 +1,42 @@
+name: Update promos.json
+
+on:
+  schedule:
+    # Запускается каждый день в 06:00 UTC (07:00 по Польше зимой)
+    - cron: "0 6 * * *"
+  workflow_dispatch: # Позволяет запускать вручную кнопкой в GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачать файлы проекта
+        uses: actions/checkout@v4
+
+      - name: Установить Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Обновить promos.json
+        run: python update_promos.py
+
+      - name: Сохранить изменения в репозиторий
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add promos.json
+          git diff --cached --quiet || (git commit -m "chore: update promos.json" && git push)
+```[span_0](start_span)[span_0](end_span)
+
+5. Нажми **Commit changes...** и подтверди сохранение в окне.
+
+### Частые мелочи, из-за которых не срабатывает
+* **Отступы:** в YAML важны пробелы (не табы), поэтому копируй блок целиком как есть.
+* **Права на запись:** после создания зайди в **Settings → Actions → General**, выбери **Read and write permissions** и сохрани — иначе робот не сможет записать `promos.json`[span_1](start_span)[span_1](end_span).
+* **Скрипт рядом:** в корне репозитория должен лежать `update_promos.py`, иначе шаг `python update_promos.py` упадёт с ошибкой[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
+
+Если на телефоне снова не найдёшь кнопку создания файла — напиши, какой браузер используешь, подскажу точный путь.
